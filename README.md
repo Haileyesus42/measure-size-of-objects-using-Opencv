@@ -54,3 +54,7 @@ main.py           the measurement tool
 requirements.txt  OpenCV and NumPy
 measurement.png   example of the on-screen overlay
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
